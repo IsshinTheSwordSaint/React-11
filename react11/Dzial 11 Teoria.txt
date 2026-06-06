@@ -1,0 +1,3 @@
+Jak będziemy chcieli zmienić wartość let count = 0  to nic się nie zmieni ponieważ count 
+było wyrenderowane raz na starcie i nie da się zmienić jego wartości a const[count,setCount]=useStat(0) to stan który przechowuje zmienna count i gdy chcemy
+ja zmienić używamy setCount(4) żeby zmienić wartość .
